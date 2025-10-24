@@ -489,6 +489,11 @@ section {
     color: var(--primary-dark);
 }
 
+.contact-item p {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
 /* ============================================
    Footer
    ============================================ */
